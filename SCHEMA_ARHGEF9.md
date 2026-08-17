@@ -1,6 +1,7 @@
 ---
 type: reference
 up: "[[Home_ARHGEF9]]"
+timestamp: "2026-08-16T23:03:24-04:00"
 ---
 
 # Wiki Schema — ARHGEF9
@@ -46,6 +47,8 @@ tags: [topic-a, topic-b]
 **Required fields**:
 - `type:` — what kind of page this is (use `untyped` if unsure)
 - `up:` — parent page in the hierarchy (usually a category page or index)
+- `created:` — ISO date (YYYY-MM-DD) the page was made
+- `timestamp:` — ISO 8601 UTC datetime of the last substantive edit
 
 **Optional typed edges** (add when the relationship is clear):
 - `source:` — literature or raw source this page summarizes
@@ -63,6 +66,14 @@ tags: [topic-a, topic-b]
 ## Page types
 
 Most page types (`concept`, `entity`, `synthesis`, etc.) have no required structure beyond the page format. Two query-driven types do, because they exist to capture content that would otherwise be dropped on the floor mid-session.
+
+**External ontology identifiers**:
+- mondo: — Mondo Disease Ontology id, e.g. mondo: "MONDO:0009291". Home page only. Set via --mondo at creation, not by hand.
+ 
+**Provenance timestamps**:
+- created: — set automatically at page creation.
+- timestamp: — ISO 8601 UTC datetime of the last substantive edit. OKF-conformant field (Google Cloud Open Knowledge Format spec, June 2026). Set by hand during ingest: date -u +%Y-%m-%dT%H:%M:%SZ. created: is kept separately as the page's original creation date and is never updated after creation.
+
 
 ### `analysis`
 
@@ -206,7 +217,9 @@ When new sources, experiments, or milestones arrive:
 
 1. Read the source material
 2. Discuss key takeaways with the user
-3. Create new pages or update existing ones (with frontmatter)
+3. Create new pages or update existing ones (with frontmatter).
+   For any EXISTING page whose content changes, set timestamp:
+   to the current UTC datetime (date -u +%Y-%m-%dT%H:%M:%SZ)
 4. Update cross-references on all affected pages
 5. Update `index_ARHGEF9.md`
 6. Append to `log_ARHGEF9.md`
