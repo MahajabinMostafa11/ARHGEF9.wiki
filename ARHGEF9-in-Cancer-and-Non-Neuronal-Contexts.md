@@ -7,7 +7,7 @@ tags: [cancer, non-neuronal, splicing]
 
 # ARHGEF9 in Cancer and Non-Neuronal Contexts
 
-A small set of papers where ARHGEF9 itself is mechanistically investigated outside inhibitory-synapse/neurodevelopmental disease — distinct from the corpus's tangential "hit-in-a-screen" papers, which are noted separately in [Publications (ARHGEF9) § Corpus composition](Publications_ARHGEF9#corpus-composition).
+A small set of papers where ARHGEF9 itself is mechanistically investigated outside inhibitory-synapse/neurodevelopmental disease — distinct from the corpus's tangential "hit-in-a-screen" papers, which are noted separately in [Publications (ARHGEF9) § Corpus composition](Publications-ARHGEF9#corpus-composition).
 
 ## Gastric cancer
 
@@ -29,4 +29,4 @@ None of these three papers overlaps with the [ARHGEF9-Related Disorder](ARHGEF9-
 
 - [ARHGEF9](ARHGEF9)
 - [Collybistin-Gephyrin Clustering](Collybistin-Gephyrin-Clustering)
-- [Publications (ARHGEF9)](Publications_ARHGEF9)
+- [Publications (ARHGEF9)](Publications-ARHGEF9)

@@ -24,4 +24,4 @@ This is the corpus's clearest evidence that ARHGEF9 dysfunction affects more tha
 - [ARHGEF9 Animal Models](ARHGEF9-Animal-Models)
 - [Collybistin-Gephyrin Clustering](Collybistin-Gephyrin-Clustering) — `extendedBy`
 - [ARHGEF9-Related Disorder](ARHGEF9-Related-Disorder)
-- [Publications (ARHGEF9)](Publications_ARHGEF9)
+- [Publications (ARHGEF9)](Publications-ARHGEF9)

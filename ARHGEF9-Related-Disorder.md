@@ -2,6 +2,7 @@
 type: entity
 up: "[[ARHGEF9]]"
 created: "2026-08-17"
+hub: true
 tags: [clinical, x-linked-intellectual-disability, epilepsy, mondo]
 ---
 
@@ -36,7 +37,7 @@ ARHGEF9/collybistin sits within a small family of inhibitory-neurotransmission d
 
 ## Key clinical references
 
-[Kalscheuer et al. 2017](Kalscheuer-2017-ARHGEF9-Phenotype-Review) is the field's systematic phenotype/genotype-correlation review. [Hines et al. 2022](Hines-2022-ARHGEF9-GABA-A-Alpha2-Phenocopy) tabulated 41 patient reports as part of establishing the receptor-binding mechanism. The full case-report list (individually short, single-family reports spanning 2008–2026) is catalogued in [Publications (ARHGEF9)](Publications_ARHGEF9) rather than given individual pages here.
+[Kalscheuer et al. 2017](Kalscheuer-2017-ARHGEF9-Phenotype-Review) is the field's systematic phenotype/genotype-correlation review. [Hines et al. 2022](Hines-2022-ARHGEF9-GABA-A-Alpha2-Phenocopy) tabulated 41 patient reports as part of establishing the receptor-binding mechanism. The full case-report list (individually short, single-family reports spanning 2008–2026) is catalogued in [Publications (ARHGEF9)](Publications-ARHGEF9) rather than given individual pages here.
 
 ## See also
 
@@ -46,4 +47,4 @@ ARHGEF9/collybistin sits within a small family of inhibitory-neurotransmission d
 - [Marco 2009 — Chromosomal Translocation (source)](Marco-2009-ARHGEF9-Chromosomal-Translocation) — `supportedBy`
 - [Kalscheuer 2017 — Phenotype Review (source)](Kalscheuer-2017-ARHGEF9-Phenotype-Review) — `definedBy`
 - [Lee 2026 — ASD Gephyrin Phosphorylation (source)](Lee-2026-ARHGEF9-ASD-Gephyrin-Phosphorylation) — `supportedBy`
-- [Publications (ARHGEF9)](Publications_ARHGEF9)
+- [Publications (ARHGEF9)](Publications-ARHGEF9)

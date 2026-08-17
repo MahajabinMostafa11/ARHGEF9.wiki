@@ -36,4 +36,5 @@ The most current mechanistic paper in the corpus and the one initially supplied 
 - [Collybistin-Gephyrin Clustering](Collybistin-Gephyrin-Clustering)
 - [ARHGEF9-Related Disorder](ARHGEF9-Related-Disorder) — `supportedBy`
 - [ARHGEF9](ARHGEF9)
-- [Publications (ARHGEF9)](Publications_ARHGEF9)
+- [Zuberi 2024 — Axon Initial Segment (source)](Zuberi-2024-Axon-Initial-Segment-ARHGEF9-DEE) — the other recent patient-variant mouse model in the corpus, targeting a different subcellular compartment (AIS vs. mPFC synapse/gephyrin phosphorylation)
+- [Publications (ARHGEF9)](Publications-ARHGEF9)

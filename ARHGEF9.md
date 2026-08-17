@@ -2,6 +2,7 @@
 type: entity
 up: "[[Home_ARHGEF9]]"
 created: "2026-08-17"
+hub: true
 tags: [gene, collybistin, rho-gef, x-linked]
 ---
 
@@ -33,7 +34,7 @@ A small set of papers implicate ARHGEF9 mechanistically outside inhibitory-synap
 
 ## Literature
 
-The full 58-record bibliography assembled for this project, with a breakdown of core vs. tangential hits, is catalogued at [Publications (ARHGEF9)](Publications_ARHGEF9).
+The full 58-record bibliography assembled for this project, with a breakdown of core vs. tangential hits, is catalogued at [Publications (ARHGEF9)](Publications-ARHGEF9).
 
 ## See also
 
@@ -41,4 +42,4 @@ The full 58-record bibliography assembled for this project, with a breakdown of 
 - [Collybistin-Gephyrin Clustering](Collybistin-Gephyrin-Clustering)
 - [ARHGEF9 Animal Models](ARHGEF9-Animal-Models)
 - [ARHGEF9 in Cancer and Non-Neuronal Contexts](ARHGEF9-in-Cancer-and-Non-Neuronal-Contexts)
-- [Publications (ARHGEF9)](Publications_ARHGEF9)
+- [Publications (ARHGEF9)](Publications-ARHGEF9)

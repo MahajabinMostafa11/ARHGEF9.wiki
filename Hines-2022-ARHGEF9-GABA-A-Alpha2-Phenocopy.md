@@ -25,4 +25,6 @@ This is the strongest causal-mechanism evidence in the corpus for a specific sub
 - [Collybistin-Gephyrin Clustering](Collybistin-Gephyrin-Clustering) — `supportedBy`
 - [ARHGEF9-Related Disorder](ARHGEF9-Related-Disorder)
 - [ARHGEF9](ARHGEF9)
-- [Publications (ARHGEF9)](Publications_ARHGEF9)
+- [ARHGEF9 Animal Models](ARHGEF9-Animal-Models) — the mouse-model family this paper's phenocopy result belongs to
+- [Kalscheuer 2017 — ARHGEF9 Phenotype Review](Kalscheuer-2017-ARHGEF9-Phenotype-Review) — the 41-patient-report baseline this paper builds its mechanistic case on
+- [Publications (ARHGEF9)](Publications-ARHGEF9)

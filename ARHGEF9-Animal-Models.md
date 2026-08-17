@@ -30,6 +30,7 @@ Taken together, the three models show that ARHGEF9 dysfunction is not phenotypic
 - [ARHGEF9](ARHGEF9)
 - [Collybistin-Gephyrin Clustering](Collybistin-Gephyrin-Clustering)
 - [ARHGEF9-Related Disorder](ARHGEF9-Related-Disorder)
+- [ARHGEF9 in Cancer and Non-Neuronal Contexts](ARHGEF9-in-Cancer-and-Non-Neuronal-Contexts) — a non-neurodevelopmental counterpoint: no comparable mouse-model work exists yet for the cancer/MS threads
 - [Zuberi 2024 — Axon Initial Segment (source)](Zuberi-2024-Axon-Initial-Segment-ARHGEF9-DEE)
 - [Lee 2026 — ASD Gephyrin Phosphorylation (source)](Lee-2026-ARHGEF9-ASD-Gephyrin-Phosphorylation)
-- [Publications (ARHGEF9)](Publications_ARHGEF9)
+- [Publications (ARHGEF9)](Publications-ARHGEF9)

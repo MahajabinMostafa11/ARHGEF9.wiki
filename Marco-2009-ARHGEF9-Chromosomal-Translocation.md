@@ -23,4 +23,4 @@ Anchors the "anxiety/aggression" and "sleep-wake" facets of the [ARHGEF9-Related
 
 - [ARHGEF9-Related Disorder](ARHGEF9-Related-Disorder) — `supportedBy`
 - [ARHGEF9](ARHGEF9)
-- [Publications (ARHGEF9)](Publications_ARHGEF9)
+- [Publications (ARHGEF9)](Publications-ARHGEF9)

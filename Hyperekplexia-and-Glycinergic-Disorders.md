@@ -26,4 +26,4 @@ A lethal, autosomal-recessive hyperekplexia syndrome with brain malformation (mi
 - [ARHGEF9-Related Disorder](ARHGEF9-Related-Disorder)
 - [ARHGEF9](ARHGEF9)
 - [Collybistin-Gephyrin Clustering](Collybistin-Gephyrin-Clustering)
-- [Publications (ARHGEF9)](Publications_ARHGEF9)
+- [Publications (ARHGEF9)](Publications-ARHGEF9)

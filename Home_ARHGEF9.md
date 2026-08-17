@@ -25,7 +25,7 @@ Welcome to the project wiki. This is an LLM-maintained knowledge base that grows
 
 **Concepts** — [Collybistin-Gephyrin Clustering](Collybistin-Gephyrin-Clustering), [Hyperekplexia and Glycinergic Disorders](Hyperekplexia-and-Glycinergic-Disorders), [ARHGEF9 Animal Models](ARHGEF9-Animal-Models)
 
-**Source summaries** — [Publications (ARHGEF9)](Publications_ARHGEF9), [Harvey 2004 — Collybistin-Gephyrin Clustering](Harvey-2004-Collybistin-Gephyrin-Clustering), [Lee 2026 — ASD Gephyrin Phosphorylation](Lee-2026-ARHGEF9-ASD-Gephyrin-Phosphorylation)
+**Source summaries** — [Publications (ARHGEF9)](Publications-ARHGEF9), [Harvey 2004 — Collybistin-Gephyrin Clustering](Harvey-2004-Collybistin-Gephyrin-Clustering), [Lee 2026 — ASD Gephyrin Phosphorylation](Lee-2026-ARHGEF9-ASD-Gephyrin-Phosphorylation)
 
 ## Getting Started
 

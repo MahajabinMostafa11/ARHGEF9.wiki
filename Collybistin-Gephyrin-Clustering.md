@@ -2,6 +2,7 @@
 type: concept
 up: "[[ARHGEF9]]"
 created: "2026-08-17"
+hub: true
 tags: [mechanism, synapse, gephyrin, gaba-a-receptor]
 ---
 
@@ -47,4 +48,4 @@ Collybistin also binds and inhibits mTORC1 signaling — a proposed second mecha
 - [Zuberi 2024 — Axon Initial Segment (source)](Zuberi-2024-Axon-Initial-Segment-ARHGEF9-DEE) — `extendedBy`
 - [Lee 2026 — ASD Gephyrin Phosphorylation (source)](Lee-2026-ARHGEF9-ASD-Gephyrin-Phosphorylation) — `extendedBy`
 - [ARHGEF9-Related Disorder](ARHGEF9-Related-Disorder)
-- [Publications (ARHGEF9)](Publications_ARHGEF9)
+- [Publications (ARHGEF9)](Publications-ARHGEF9)

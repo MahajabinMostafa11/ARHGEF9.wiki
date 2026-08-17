@@ -27,4 +27,4 @@ This paper is the mechanistic ground truth that essentially every later ARHGEF9 
 
 - [Collybistin-Gephyrin Clustering](Collybistin-Gephyrin-Clustering) — `defines`
 - [ARHGEF9](ARHGEF9)
-- [Publications (ARHGEF9)](Publications_ARHGEF9)
+- [Publications (ARHGEF9)](Publications-ARHGEF9)

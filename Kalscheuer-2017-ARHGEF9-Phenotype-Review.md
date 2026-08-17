@@ -23,4 +23,6 @@ This is the closest thing the corpus has to a pre-existing "disease page" for AR
 
 - [ARHGEF9-Related Disorder](ARHGEF9-Related-Disorder) — `definedBy`
 - [ARHGEF9](ARHGEF9)
-- [Publications (ARHGEF9)](Publications_ARHGEF9)
+- [Marco 2009 — ARHGEF9 Chromosomal Translocation (source)](Marco-2009-ARHGEF9-Chromosomal-Translocation) — one of the earlier case reports this review's phenotype spectrum aggregates
+- [Hines 2022 — GABA-A α2 Phenocopy (source)](Hines-2022-ARHGEF9-GABA-A-Alpha2-Phenocopy) — later mechanistic extension of this review's genotype-phenotype correlation
+- [Publications (ARHGEF9)](Publications-ARHGEF9)
