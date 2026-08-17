@@ -1,6 +1,8 @@
 ---
 type: index
 up: "[[WIKI-INDEX]]"
+created: "2026-08-17"
+mondo: "MONDO:0010375"
 ---
 
 # ARHGEF9
@@ -19,7 +21,11 @@ Welcome to the project wiki. This is an LLM-maintained knowledge base that grows
      curated human-facing nav surface, not a comprehensive catalog —
      leave that to the Index. -->
 
-*No categories yet. Add them here as the wiki grows.*
+**Entities** — [ARHGEF9](ARHGEF9), [ARHGEF9-Related Disorder](ARHGEF9-Related-Disorder)
+
+**Concepts** — [Collybistin-Gephyrin Clustering](Collybistin-Gephyrin-Clustering), [Hyperekplexia and Glycinergic Disorders](Hyperekplexia-and-Glycinergic-Disorders), [ARHGEF9 Animal Models](ARHGEF9-Animal-Models)
+
+**Source summaries** — [Publications (ARHGEF9)](Publications_ARHGEF9), [Harvey 2004 — Collybistin-Gephyrin Clustering](Harvey-2004-Collybistin-Gephyrin-Clustering), [Lee 2026 — ASD Gephyrin Phosphorylation](Lee-2026-ARHGEF9-ASD-Gephyrin-Phosphorylation)
 
 ## Getting Started
 
