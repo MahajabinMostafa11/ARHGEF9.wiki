@@ -2,6 +2,7 @@
 type: concept
 up: "[[ARHGEF9-Related-Disorder]]"
 created: "2026-08-17"
+timestamp: "2026-08-17T00:13:40-04:00"
 tags: [hyperekplexia, glycine-receptor, differential-diagnosis]
 ---
 

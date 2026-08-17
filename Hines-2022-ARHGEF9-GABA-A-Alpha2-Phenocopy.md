@@ -2,6 +2,7 @@
 type: source-summary
 up: "[[Collybistin-Gephyrin-Clustering]]"
 created: "2026-08-17"
+timestamp: "2026-08-17T00:13:40-04:00"
 source: "https://doi.org/10.1038/s41380-022-01468-z"
 supports: "[[Collybistin-Gephyrin-Clustering]]"
 related: "[[ARHGEF9-Related-Disorder]]"

@@ -2,6 +2,7 @@
 type: source-summary
 up: "[[ARHGEF9-Related-Disorder]]"
 created: "2026-08-17"
+timestamp: "2026-08-17T00:13:40-04:00"
 source: "https://doi.org/10.1212/NXG.0000000000000148"
 defines: "[[ARHGEF9-Related-Disorder]]"
 tags: [clinical, review, genotype-phenotype]

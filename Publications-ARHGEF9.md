@@ -2,6 +2,7 @@
 type: source-summary
 up: "[[Home_ARHGEF9]]"
 created: "2026-08-17"
+timestamp: "2026-08-17T00:13:27-04:00"
 source: "raw sources/publications_arhgef9.json"
 tags: [bibliography, corpus]
 ---

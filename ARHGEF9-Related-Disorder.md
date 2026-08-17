@@ -2,6 +2,7 @@
 type: entity
 up: "[[ARHGEF9]]"
 created: "2026-08-17"
+timestamp: "2026-08-17T00:13:40-04:00"
 hub: true
 tags: [clinical, x-linked-intellectual-disability, epilepsy, mondo]
 ---

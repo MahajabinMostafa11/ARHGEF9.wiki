@@ -2,6 +2,7 @@
 type: source-summary
 up: "[[ARHGEF9-Related-Disorder]]"
 created: "2026-08-17"
+timestamp: "2026-08-17T00:13:40-04:00"
 source: "https://doi.org/10.1002/humu.20814"
 supports: "[[ARHGEF9-Related-Disorder]]"
 tags: [foundational, clinical, translocation]

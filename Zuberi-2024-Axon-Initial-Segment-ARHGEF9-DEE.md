@@ -2,6 +2,7 @@
 type: source-summary
 up: "[[ARHGEF9-Animal-Models]]"
 created: "2026-08-17"
+timestamp: "2026-08-17T00:13:40-04:00"
 source: "https://doi.org/10.1073/pnas.2400709121"
 extends: "[[Collybistin-Gephyrin-Clustering]]"
 tags: [mouse-model, axon-initial-segment, dee]

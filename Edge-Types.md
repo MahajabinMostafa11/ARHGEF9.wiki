@@ -1,6 +1,7 @@
 ---
 type: index
 up: "[[SCHEMA_ARHGEF9]]"
+timestamp: "2026-08-16T23:03:24-04:00"
 tags: [conventions, vocabulary, kg]
 ---
 
